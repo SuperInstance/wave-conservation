@@ -2,7 +2,7 @@
 rust-version = "1.70"
 readme = "README.md"
 name = "wave-conservation"
-version = "0.1.0"
+version = "0.1.2"
 edition = "2021"
 description = "Spectral wave propagation: wave speed = √λ₂, CR predicts coherence, standing waves reveal eigenvalue spectrum. Pure Rust."
 license = "MIT"
